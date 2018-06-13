@@ -12,6 +12,8 @@ This glossary is in it's very early stages. An alphabetizing mechanism is needed
 
 ### Deep Neural Network
 
+### Recurrent Neural Network
+
 ### Disambiguation
 
 ### Morphology
@@ -37,6 +39,8 @@ This glossary is in it's very early stages. An alphabetizing mechanism is needed
 ### Softmax
 
 ### One-hot encoding
+
+### GPU
 
 # Libraries, Frameworks
 

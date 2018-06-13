@@ -1,9 +1,19 @@
-# Loss function
+## Loss function
 
-# Activation function
+## Activation function
 
-# disappearing/exploding parameter
+## Disappearing/exploding parameter
 
-# HMM (Hidden Markov Model)
+## HMM (Hidden Markov Model)
 
-# Bayesean Hierarchical Model
+## Bayesean Hierarchical Model
+
+## Gensim
+
+## NLTK
+
+## Keras
+
+## TensorFlow
+
+## Deep Neural Network

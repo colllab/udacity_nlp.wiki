@@ -1,17 +1,22 @@
 # Home
-[[Quick start]]
-
-[[Browser benefits]]
-
-[[Features]]
-
-[[Examples]]
 
 # Part 1
-[[Exercize 1]]
+[[Exercise 1]]
 
-[[Exercize 2]]
+[[Exercise 2]]
 
 [[Project 1]]
+
+# Part 2
+
+[[Exercise 1]]
+
+[[Project 2]]
+
+# Part 3
+
+[[Exercise 1]]
+
+[[Project 2]]
 
 # Glossary

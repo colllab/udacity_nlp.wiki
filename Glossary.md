@@ -14,6 +14,12 @@ This glossary is in it's very early stages. An alphabetizing mechanism is needed
 
 ### Recurrent Neural Network
 
+### Forward Propagation
+
+### Backward Propagation
+
+### Partial Derivative
+
 ### Disambiguation
 
 ### Morphology

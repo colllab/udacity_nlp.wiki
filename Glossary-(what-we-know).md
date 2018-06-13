@@ -12,33 +12,33 @@ This glossary is in it's very early stages. An alphabetizing mechanism is needed
 
 ### Deep Neural Network
 
-## Disambiguation
+### Disambiguation
 
-## Morphology
+### Morphology
 
-## Phonology
+### Phonology
 
-## Stemming
+### Stemming
 
-## Lemmitization
+### Lemmitization
 
-## Stop words
+### Stop words
 
-## Corpus
+### Corpus
 
-## Training
+### Training
 
-## Gradient Descent
+### Gradient Descent
 
-## Classification
+### Classification
 
-## Cross-entropy testing
+### Cross-entropy testing
 
-## Softmax
+### Softmax
 
-## One-hot encoding
+### One-hot encoding
 
-## Libraries, Frameworks
+# Libraries, Frameworks
 
 ### Spacey.io
 

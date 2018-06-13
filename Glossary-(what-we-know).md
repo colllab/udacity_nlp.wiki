@@ -1,3 +1,5 @@
+This glossary is in it's very early stages. An alphabetizing mechanism is needed. Breaking the glossary into categories may prove useful.
+
 ## Loss function
 
 ## Activation function

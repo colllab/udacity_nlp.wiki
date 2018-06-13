@@ -1,4 +1,4 @@
-# Overview
+# Home
 [[Quick start]]
 
 [[Browser benefits]]
@@ -7,11 +7,11 @@
 
 [[Examples]]
 
-# Test design
-[[Interfaces]]
+# Part 1
+[[Exercize 1]]
 
-[[XML specification]]
+[[Exercize 2]]
 
-[[Test_create tool]]
+[[Project 1]]
 
-[[Pooling tests]]
+# Glossary

@@ -1,24 +1,16 @@
 This glossary is in it's very early stages. An alphabetizing mechanism is needed. Breaking the glossary into categories may prove useful. This glossary isn't meant to replicate Wikipedia (nor link to it), but rather it is meant to function as a recall and knowledge integration exercise. Write a (short!) definition about a term you're a bit shaky on. If you're feeling ambitious, hoist a topic into its own wiki-page (with a direct index in the TOC). There you can really nail down what you know you know. And please, go ahead and add more terms! What do we need to know?
 
-## Loss function
+### Loss function
 
-## Activation function
+### Activation function
 
-## Disappearing/exploding parameter
+### Disappearing/exploding parameter
 
-## HMM (Hidden Markov Model)
+### HMM (Hidden Markov Model)
 
-## Bayesean Hierarchical Model
+### Bayesean Hierarchical Model
 
-## Gensim
-
-## NLTK
-
-## Keras
-
-## TensorFlow
-
-## Deep Neural Network
+### Deep Neural Network
 
 ## Disambiguation
 
@@ -45,3 +37,17 @@ This glossary is in it's very early stages. An alphabetizing mechanism is needed
 ## Softmax
 
 ## One-hot encoding
+
+## Libraries, Frameworks
+
+### Spacey.io
+
+### Pomegranate
+
+### Gensim
+
+### NLTK
+
+### Keras
+
+### TensorFlow

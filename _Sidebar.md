@@ -1,4 +1,4 @@
-# [[Home]]
+# [[Udacity NLP nano-degree]]
 
 # [[Part 1]]
 

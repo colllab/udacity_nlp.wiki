@@ -52,6 +52,10 @@ This glossary is in its very early stages. An alphabetizing mechanism is needed.
 
 ### Learning Rate
 
+### Overfitting
+
+### Regularization
+
 # Libraries, Frameworks
 
 ### Spacey.io

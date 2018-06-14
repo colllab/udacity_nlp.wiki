@@ -1,4 +1,4 @@
-# Home
+# [[Home]]
 
 # Part 1
 [[Exercise 1]]
@@ -19,4 +19,4 @@
 
 [[Project 2]]
 
-# Glossary
+# [[Glossary]]

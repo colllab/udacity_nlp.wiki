@@ -1,1 +1,1 @@
-<Placeholder for introducing the first module of the course and what it covers>
+Placeholder for introducing the first module of the course and what it covers

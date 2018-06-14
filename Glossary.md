@@ -48,6 +48,10 @@ This glossary is in its very early stages. An alphabetizing mechanism is needed.
 
 ### GPU
 
+### Hyperparameter
+
+### Learning Rate
+
 # Libraries, Frameworks
 
 ### Spacey.io

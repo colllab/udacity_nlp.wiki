@@ -1,4 +1,4 @@
-# [[Udacity NLP nano-degree]]
+# [[Udacity NLP nanodegree]]
 
 # [[Part 1]]
 
